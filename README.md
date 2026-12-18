@@ -21,10 +21,10 @@ I take AI from a business problem to production, and I prove it works.
 
 ## Stack
 
-**AI:** LLMs, AI agents, Claude Code, MCP, LangChain, Ollama, QLoRA · **ML:** scikit-learn, LightGBM, XGBoost
-**Backend:** Python, FastAPI, Go, Node.js, TypeScript · **Data:** SQL, PostgreSQL, Supabase, PySpark
-**Cloud & DevOps:** AWS, Terraform, Docker, CI/CD, GitHub Actions, Linux · **Security:** CodeQL, SAST
-**Design:** Figma, design systems, prototyping
+- **AI:** LLMs, AI agents, Claude Code, MCP, LangChain, Ollama, QLoRA · **ML:** scikit-learn, LightGBM, XGBoost
+- **Backend:** Python, FastAPI, Go, Node.js, TypeScript · **Data:** SQL, PostgreSQL, Supabase, PySpark
+- **Cloud & DevOps:** AWS, Terraform, Docker, CI/CD, GitHub Actions, Linux · **Security:** CodeQL, SAST
+- **Design:** Figma, design systems, prototyping
 
 ## Also
 
